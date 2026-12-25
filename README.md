@@ -13,33 +13,13 @@ La misión: la bomba solo se enciende cuando el nivel baja de 20 y se apaga al l
 
 ## Archivos
 
-- `index.html`: todo el juego en un solo archivo (HTML, CSS y JavaScript). No usa librerías ni internet, y no recoge ni envía datos.
+- `index.html`: todo el juego en un solo archivo (HTML, CSS y JavaScript). 
 
-## Publicar en GitHub Pages
 
-1. Crea un repositorio nuevo en GitHub (por ejemplo `sala-de-control`), público.
-2. Sube `index.html` y este `README.md` (botón **Add file → Upload files**).
-3. Ve a **Settings → Pages**. En **Build and deployment**, elige **Deploy from a branch**, rama `main` y carpeta `/ (root)`. Guarda.
-4. Espera uno o dos minutos. El enlace queda como `https://TU-USUARIO.github.io/sala-de-control/`.
-5. Pega ese enlace en el AVA y en la hoja de ruta.
+## Uso en clase 
 
-## Uso en clase y en el video
-
-- Para saltar directo a una estación, agrega `?estacion=2` (1 a 4; 5 es la constancia) al final del enlace.
-- Página de verificación para el docente: agrega `#verificar` al enlace. Se escribe el nombre tal como aparece en la constancia, la fecha y el código.
 - El código se calcula con el nombre y la fecha. Sirve para dar trazabilidad a la evidencia; no es un mecanismo de seguridad, porque el cálculo está en el código del juego.
 - El progreso no se guarda: si se recarga la página, el juego vuelve al inicio.
-
-## Personalizar
-
-Al comienzo del bloque `<script>` de `index.html` hay dos constantes:
-
-```js
-const MIN = 20;   // nivel por debajo del cual se activa la bomba
-const OBJ = 90;   // nivel objetivo (recomendado entre 80 y 95)
-```
-
-Si cambias `OBJ`, las lecturas de la prueba de escritorio y la clave del candado se ajustan solas (con 80, la clave pasa a ser 380).
 
 ## Compatibilidad
 
